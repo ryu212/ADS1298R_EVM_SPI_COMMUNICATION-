@@ -1,0 +1,2 @@
+source /home/long/ADS1298RtestSPI/testADS1298R/build/gdbinit/symbols
+source /home/long/ADS1298RtestSPI/testADS1298R/build/gdbinit/connect

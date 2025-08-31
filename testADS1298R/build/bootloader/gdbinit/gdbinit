@@ -1,0 +1,2 @@
+source /home/long/ADS1298RtestSPI/testADS1298R/build/bootloader/gdbinit/symbols
+source /home/long/ADS1298RtestSPI/testADS1298R/build/bootloader/gdbinit/connect
